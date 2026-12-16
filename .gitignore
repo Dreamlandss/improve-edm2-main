@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.log
+.idea/
+.vscode/
+*.pth
+*.ckpt
+*.zip
+*.tar.gz
