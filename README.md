@@ -1,6 +1,6 @@
-# Anonymous Implementation
+# Implementation
 
-This repository contains the implementation accompanying our ICLR 2027 submission. The code is based on the official EDM2 implementation released by NVIDIA. The original copyright notices and license information are retained in the source files.
+This repository contains the implementation accompanying our submission. The code is based on the official EDM2 implementation released by NVIDIA. The original copyright notices and license information are retained in the source files.
 
 The following example shows how to train and evaluate **Configuration E on CIFAR-10**.
 
@@ -36,7 +36,7 @@ python reconstruct_phema.py \
     --outdir=out/edm2-cifar10 \
     --outstd=0.010,0.015,...,0.200 \
     --batch=8 \
-    --outkimg=0062914
+    --outkimg=0057671
 ```
 
 The `--outstd` option specifies the EMA length sweep used in our evaluation.
@@ -47,7 +47,7 @@ FID can be evaluated using a reconstructed EMA checkpoint:
 
 ```bash
 torchrun --standalone --nproc_per_node=4 calculate_metrics.py gen \
-    --net=out/edm2-cifar10/phema-0062914-0.080.pkl \
+    --net=out/edm2-cifar10/phema-0057671-0.080.pkl \
     --ref=fid-refs/cifar10-32-edm2-inception-dino.pkl \
     --seed=123456789 \
     --steps=18
