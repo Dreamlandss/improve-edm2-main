@@ -70,7 +70,7 @@ We also provide selected pretrained models corresponding to the best FID achieve
 |---|--------------|---------------------------------------------------------------------------------------------------------------------------------|
 | CIFAR-10 | F            | [phema-0104857-0.110.pkl](https://huggingface.co/Dreamland1235/improve-edm2/resolve/main/CIFAR10/F/out/phema-0104857-0.110.pkl) |
 | AFHQv2-64 | E            | [phema-0062914-0.010.pkl](https://huggingface.co/Dreamland1235/improve-edm2/resolve/main/AFHQV2/E/out/phema-0062914-0.010.pkl)  |
-| FFHQ-64 | E            | [phema-0104857-0.015.pkl](https://huggingface.co/Dreamland1235/improve-edm2/resolve/main/FFHQ/E/out/phema-0104857-0.015.pkl)    |
+| FFHQ-64 | E            | [phema-0094371-0.015.pkl](https://huggingface.co/Dreamland1235/improve-edm2/resolve/main/FFHQ/E/out/phema-0094371-0.015.pkl)    |
 
 ## EMA Reconstruction
 
