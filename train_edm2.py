@@ -53,7 +53,7 @@ config_presets = {
     'edm2-img64-xl': dnnlib.EasyDict(duration=640 << 20, batch=2048, channels=384, lr=0.0070, decay=35000, dropout=0.10,
                                      P_mean=-0.8, P_std=1.6),
     # Modified
-    'edm2-cifar10': dnnlib.EasyDict(duration=100 << 20, batch=512, channels=128, lr=0.0170, decay=20000,
+    'edm2-cifar10': dnnlib.EasyDict(duration=60 << 20, batch=512, channels=128, lr=0.0170, decay=20000,
                                     dropout=0.13,
                                     P_mean=-1.2, P_std=1.2, channel_mult=[2, 2, 2], num_blocks=4,
                                     attn_resolutions=[16], center_resolutions=[32, 16, 8],
